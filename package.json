@@ -1,27 +1,39 @@
 {
-  "name": "introdução-à-segurança-web-com-java",
+  "name": "ufcd-10791-seguranca-web-java",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
   "scripts": {
     "dev": "ng serve",
     "build": "ng build",
-    "preview": "ng serve --configuration=production"
+    "preview": "ng serve --configuration=production",
+    "audit": "npm audit --omit=dev"
   },
   "dependencies": {
-    "rxjs": "^7.8.2",
-    "@angular/compiler": "^21.0.0",
-    "@angular/platform-browser": "^21.0.0",
-    "@angular/core": "^21.0.0",
-    "@angular/common": "^21.0.0",
-    "@angular/build": "^21.0.0",
-    "@angular/cli": "^21.0.0",
-    "@angular/compiler-cli": "^21.0.0",
-    "tailwindcss": "latest"
+    "@angular/common": "~21.2.27",
+    "@angular/core": "~21.2.27",
+    "@angular/platform-browser": "~21.2.27",
+    "rxjs": "~7.8.2",
+    "tslib": "^2.8.1"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0"
+    "@angular/build": "~21.2.33",
+    "@angular/cli": "~21.2.33",
+    "@angular/compiler": "~21.2.27",
+    "@angular/compiler-cli": "~21.2.27",
+    "@tailwindcss/postcss": "~4.3.5",
+    "postcss": "~8.5.35",
+    "tailwindcss": "~4.3.5",
+    "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "glob": "^15.0.5",
+    "minimatch": "^11.0.13",
+    "semver@7": "^7.8.6",
+    "tar": "^8.1.9"
   }
 }

@@ -1,47 +1,26 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-PT">
 <head>
   <meta charset="utf-8" />
+  <!--
+    Content Security Policy: everything is served from our own origin (no CDNs).
+    style-src needs 'unsafe-inline' because Angular injects component styles at runtime.
+    frame-ancestors / X-Frame-Options / nosniff cannot be set from a <meta> tag:
+    configure them as HTTP headers on the host (see README, "Deploy").
+  -->
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+  />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>UFCD 10791: Segurança em Aplicações JAVA</title>
+  <meta name="description" content="Material de apoio da UFCD 10791 — boas e más práticas de segurança em aplicações web Java." />
   <base href="/" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    /* Custom scrollbar inspired by Apple's design */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #18181b; /* zinc-900 */
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #52525b; /* zinc-600 */
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #71717a; /* zinc-500 */
-    }
-  </style>
-<script type="importmap">
-{
-  "imports": {
-    "rxjs": "https://aistudiocdn.com/rxjs@^7.8.2?conditions=es2015",
-    "rxjs/operators": "https://aistudiocdn.com/rxjs@^7.8.2/operators?conditions=es2015",
-    "rxjs/ajax": "https://aistudiocdn.com/rxjs@^7.8.2/ajax?conditions=es2015",
-    "rxjs/webSocket": "https://aistudiocdn.com/rxjs@^7.8.2/webSocket?conditions=es2015",
-    "rxjs/testing": "https://aistudiocdn.com/rxjs@^7.8.2/testing?conditions=es2015",
-    "rxjs/fetch": "https://aistudiocdn.com/rxjs@^7.8.2/fetch?conditions=es2015",
-    "@angular/compiler": "https://next.esm.sh/@angular/compiler@^21.0.1?external=rxjs",
-    "@angular/platform-browser": "https://next.esm.sh/@angular/platform-browser@^21.0.1?external=rxjs",
-    "@angular/core": "https://next.esm.sh/@angular/core@^21.0.1?external=rxjs",
-    "@angular/common": "https://next.esm.sh/@angular/common@^21.0.1?external=rxjs"
-  }
-}
-</script>
+  <meta name="theme-color" content="#000000" />
 </head>
 <body class="bg-black antialiased">
   <app-root></app-root>
+  <noscript>Esta página precisa de JavaScript.</noscript>
 </body>
 </html>
