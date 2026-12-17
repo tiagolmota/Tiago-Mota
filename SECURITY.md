@@ -1,21 +1,21 @@
-# Security Policy
+# Política de Segurança
 
-## Supported Versions
+## Versões suportadas
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Apenas a versão mais recente do ramo `main` recebe correções de segurança.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reportar uma vulnerabilidade
 
-## Reporting a Vulnerability
+Não abras uma *issue* pública para vulnerabilidades.
 
-Use this section to tell people how to report a vulnerability.
+Usa o separador **Security → Report a vulnerability** deste repositório no GitHub (Private Vulnerability Reporting). Indica:
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+- o componente afetado (aplicação web ou `tools/notebooklm-obsidian`);
+- os passos para reproduzir e o impacto esperado.
+
+Resposta inicial em até 7 dias. Se a vulnerabilidade for confirmada, é corrigida e divulgada depois de existir correção; se for recusada, explicamos porquê.
+
+## Âmbito
+
+- A aplicação web é estática: não tem backend, autenticação nem recolha de dados.
+- Os exemplos de código "má prática" são **intencionalmente vulneráveis** para fins didáticos e não constituem vulnerabilidades do projeto. Erros nos exemplos de "boa prática" são bem-vindos como reporte.

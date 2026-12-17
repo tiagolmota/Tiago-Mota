@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Tailwind only scans files it can see; make sure templates and the topic data are included. */
+@source "./";
+
+html {
+  color-scheme: dark;
+}
+
+/* Scrollbar styling (WebKit + standard) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #52525b #18181b; /* zinc-600 on zinc-900 */
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #18181b;
+}
+::-webkit-scrollbar-thumb {
+  background: #52525b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #71717a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

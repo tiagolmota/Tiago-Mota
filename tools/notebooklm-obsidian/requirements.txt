@@ -1,0 +1,4 @@
+# NotebookLM CLI (provides the `nlm` command). Requires Python 3.11+.
+notebooklm-mcp-cli>=0.20.1,<0.21
+# Claude API, only needed for --ai-enhance / --conflict-resolution merge.
+anthropic>=2.22,<3
